@@ -6,7 +6,7 @@ import { getPublicGuides } from "@/lib/public-guides";
 import { categories } from "@/data/categories";
 import { canonicalGuideHref } from "@/lib/migrated-silos";
 
-export const revalidate = 604800;
+export const revalidate = false;
 
 export const metadata: Metadata = buildMetadata({
   title: "All Buying Guides – Complete List",

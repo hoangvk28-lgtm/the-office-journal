@@ -17,7 +17,7 @@ import {
   type LateralCabinet,
 } from "@/data/guides/best-lateral-wood-file-cabinets";
 
-export const revalidate = 604800;
+export const revalidate = false;
 
 export const metadata: Metadata = buildMetadata({
   title: metaTitle,

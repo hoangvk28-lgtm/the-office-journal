@@ -20,7 +20,7 @@ import {
   type GuideProduct,
 } from "@/data/guides/best-10-inch-lcd-writing-tablets";
 
-export const revalidate = 604800;
+export const revalidate = false;
 
 export const metadata: Metadata = buildMetadata({
   title: metaTitle,

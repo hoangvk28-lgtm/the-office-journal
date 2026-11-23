@@ -22,7 +22,7 @@ import { guides as staticGuides } from "@/data/guides";
 
 type Props = { params: Promise<{ slug: string }> };
 
-export const revalidate = 86400;
+export const revalidate = false;
 
 // ─── Per-category editorial educational topics ────────────────────────────────
 

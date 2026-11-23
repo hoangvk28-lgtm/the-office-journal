@@ -6,7 +6,7 @@ import { getCategoryBySlug } from "@/data/categories";
 import { getPublicGuidesByCategory } from "@/lib/public-guides";
 import { buildMetadata } from "@/lib/seo";
 
-export const revalidate = 86400;
+export const revalidate = false;
 
 const SLUG = "chairs";
 

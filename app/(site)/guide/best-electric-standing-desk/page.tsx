@@ -17,7 +17,7 @@ import {
   type ElectricDesk,
 } from "@/data/guides/best-electric-standing-desk";
 
-export const revalidate = 604800;
+export const revalidate = false;
 
 export const metadata: Metadata = buildMetadata({
   title: metaTitle,

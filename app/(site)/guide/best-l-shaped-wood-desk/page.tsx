@@ -17,7 +17,7 @@ import {
   type LShapedDesk,
 } from "@/data/guides/best-l-shaped-wood-desk";
 
-export const revalidate = 604800;
+export const revalidate = false;
 
 export const metadata: Metadata = buildMetadata({
   title: metaTitle,

@@ -17,7 +17,7 @@ import {
   type SmallStandingDesk,
 } from "@/data/guides/best-small-standing-desk";
 
-export const revalidate = 604800;
+export const revalidate = false;
 
 export const metadata: Metadata = buildMetadata({
   title: metaTitle,

@@ -7,7 +7,7 @@ import { getPublicGuidesByCategory } from "@/lib/public-guides";
 import { canonicalGuidePath } from "@/lib/migrated-silos";
 import { DEPARTMENT_MATCH_SLUGS } from "@/lib/departments";
 
-export const revalidate = 86400;
+export const revalidate = false;
 
 const SLUG = "ergonomics";
 

@@ -6,7 +6,7 @@ import { buildMetadata } from "@/lib/seo";
 import { getPublicGuidesByCategory } from "@/lib/public-guides";
 import { matchSlugsForSilo } from "@/lib/migrated-silos";
 
-export const revalidate = 86400;
+export const revalidate = false;
 
 const SLUG = "desk-setup";
 

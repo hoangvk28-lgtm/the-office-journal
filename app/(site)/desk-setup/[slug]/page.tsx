@@ -7,7 +7,7 @@ import { getPublicGuideBySlug, getPublicGuidesByCategory } from "@/lib/public-gu
 import { buildMetadata, SITE_URL } from "@/lib/seo";
 import { matchSlugsForSilo, hasLegacyLiteralRoute } from "@/lib/migrated-silos";
 
-export const revalidate = 604800;
+export const revalidate = false;
 
 type Props = { params: Promise<{ slug: string }> };
 

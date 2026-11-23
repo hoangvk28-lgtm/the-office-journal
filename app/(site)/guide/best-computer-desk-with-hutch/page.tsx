@@ -17,7 +17,7 @@ import {
   type HutchDesk,
 } from "@/data/guides/best-computer-desk-with-hutch";
 
-export const revalidate = 604800;
+export const revalidate = false;
 
 export const metadata: Metadata = buildMetadata({
   title: metaTitle,

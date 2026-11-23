@@ -7,7 +7,7 @@ import { MIGRATED_CATEGORY_TO_SILO } from "@/lib/migrated-silos";
 import { categories } from "@/data/categories";
 import { getPublicProducts } from "@/lib/public-products";
 
-export const revalidate = 86400;
+export const revalidate = false;
 
 export const metadata: Metadata = buildMetadata({
   title: "All Categories -- Small Space Products | The Office Journal",

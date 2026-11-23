@@ -4,7 +4,7 @@ import { SiloHub } from "@/components/sections/SiloHub";
 import { getSiloBySlug } from "@/data/silos";
 import { buildMetadata } from "@/lib/seo";
 
-export const revalidate = 86400;
+export const revalidate = false;
 
 const SLUG = "workspace-ideas";
 

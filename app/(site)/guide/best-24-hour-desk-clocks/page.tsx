@@ -20,7 +20,7 @@ import {
   type GuideProduct,
 } from "@/data/guides/best-24-hour-desk-clocks";
 
-export const revalidate = 604800;
+export const revalidate = false;
 
 export const metadata: Metadata = buildMetadata({
   title: metaTitle,

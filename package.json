@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "NODE_OPTIONS=--max-old-space-size=5120 next dev --webpack --disable-source-maps",
-    "build": "node --max-old-space-size=4096 node_modules/next/dist/bin/next build",
+    "build": "next build && node scripts/prune-export-segments.mjs",
     "start": "next start",
     "lint": "eslint",
     "seed:products": "npx tsx scripts/seed-products.ts",

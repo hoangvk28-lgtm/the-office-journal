@@ -48,8 +48,28 @@ export async function generateStaticParams() {
   // rendered on-demand through the RichGuidePage branch below and must also stay out
   // of eager static generation here, whether or not they still have a literal route
   // directory - that's the whole point of moving them off the eager-build path.
+  // Every guide backed by a rich data/guides/<slug>.ts file MUST be prerendered here.
+  // This route used to exclude them (`&& !guideDataLoaders[slug]`) so they would render
+  // on-demand and ISR-cache on first request, which kept Vercel build times down. That
+  // assumption does not hold on the current target: the site ships as `output: "export"`
+  // static assets on Cloudflare Pages, where a page that is not emitted at build time
+  // simply does not exist. The filter took 4,790 of 5,777 sitemap URLs (83% of the site)
+  // offline with a green build and no warning. Do not reintroduce it unless the deploy
+  // target regains real on-demand rendering.
+  //
+  // Guides whose canonical URL has moved into a topic silo (/chairs/<slug>, etc.) stay
+  // excluded on purpose: the page component calls permanentRedirect() for them, which a
+  // static export cannot represent, so prerendering them here would emit a contentful-
+  // looking 200 shell with a self-referencing canonical - 1,303 soft-404 duplicates.
+  // Each of those guides is reachable, and sitemap-listed, at its silo URL instead.
+  const migratedToSilo = new Set(
+    (await getPublicGuides())
+      .filter((g) => siloForGuide(g.categorySlug, g.subcategorySlug))
+      .map((g) => g.slug)
+  );
+
   const all = [...new Set([...guideSlugs, ...categorySlugs])].filter(
-    (slug) => !staticRouteSlugs.has(slug) && !guideDataLoaders[slug]
+    (slug) => !staticRouteSlugs.has(slug) && !migratedToSilo.has(slug)
   );
   return all.map((slug) => ({ slug }));
 }

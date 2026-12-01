@@ -23,9 +23,9 @@
  * URLs as plain text, with none of the `rel="nofollow sponsored"` that
  * suppresses them in the HTML. Crawlers and AI agents that read a payload
  * fetch those bare URLs directly, and Amazon Associates counts every fetch
- * as a CLICK - which is how this site accumulated ~1,000 zero-conversion
- * clicks in a day with almost no real traffic. 5,757 payloads were exposing
- * them. `robots.txt` now disallows `/*.txt$` as well, but that only stops
+ * as a CLICK - which is how this site accumulated a day's worth of
+ * zero-conversion clicks with almost no real traffic. 5,757 payloads were
+ * exposing them. `robots.txt` now disallows `/*.txt$` as well, but that only stops
  * crawlers that choose to obey it; deleting the files stops everyone.
  *
  * Dropping them is safe: Next's router treats a non-OK payload response as a

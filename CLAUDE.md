@@ -220,7 +220,9 @@ target="_blank"
 
 ### MANDATORY: Affiliate links are never raw amazon.com URLs - always `/go/` (added 2026-12-01)
 
-**Background.** Amazon Associates reported ~964 clicks in one day on `theofficejournal-20` against almost no GA4 traffic and zero orders (and 349 on `gardeningisezee-20`, also zero orders), while the healthy sibling site `worthrated-20` converted 178 clicks into 36 orders. The cause was crawlers following outbound links: the build emitted **321,356 tagged amazon.com URLs across 5,839 pages** (~26-34 per guide), `robots.txt` allowed every SEO/backlink crawler, and the 4,790 new URLs opened by commit `f2561aca` (2026-11-27) plus an IndexNow ping produced a crawl surge that peaked three days later. Sustained zero-conversion click volume is the pattern Amazon flags as "invalid / artificially generated traffic", which risks the whole account - including the site that actually earns.
+**Background.** Affiliate click counts spiked far above real traffic, with no corresponding orders, while sibling sites on the same account converted normally. The cause was crawlers following outbound links: the build emitted **321,356 tagged amazon.com URLs across 5,839 pages** (~26-34 per guide), `robots.txt` allowed every SEO/backlink crawler, and the 4,790 new URLs opened by commit `f2561aca` (2026-11-27) plus an IndexNow ping produced a crawl surge that peaked three days later. Sustained zero-conversion click volume is the pattern Amazon flags as "invalid / artificially generated traffic", which risks the whole account - including the sites that actually earn.
+
+> Figures, dates and the full write-up are kept out of this repo, which is public. See `reports/affiliate-click-anomaly.md` locally (gitignored).
 
 **The rule.** No `href` anywhere in the codebase may be a raw `amazon.com` URL. Every affiliate link renders as a same-origin `/go/` path:
 

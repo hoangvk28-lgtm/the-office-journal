@@ -6,3 +6,9 @@ node_modules
 design/
 /out/
 tests/go.mjs
+
+# Commercial performance data: click counts, order counts, conversion rates
+# and tracking IDs across every site on the Associates account. This repo is
+# public, so these stay local. Back them up outside git.
+reports/affiliate-click-anomaly.md
+reports/cloudflare-traffic-*.json

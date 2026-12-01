@@ -210,3 +210,39 @@ export const onRequestGet: (context: {
     },
   });
 };
+
+/**
+ * HEAD is never a human clicking through to buy something. It is what broken
+ * link checkers, SEO auditors and preview fetchers use, and those are a
+ * documented cause of phantom Amazon Associates clicks - a weekly link audit
+ * across 160,000 affiliate links would register 160,000 of them.
+ *
+ * So HEAD is answered here directly and is NEVER redirected: the Location
+ * header is absent, so nothing is ever forwarded to Amazon and no click can
+ * be counted.
+ *
+ * It returns 204 rather than falling through. Without a handler Pages serves
+ * the static-asset 404, which would make every link checker report all
+ * 160,000 affiliate links as broken - noise that would bury a real broken
+ * link. 204 tells a checker the URL is fine while still going nowhere.
+ */
+export const onRequestHead: (context: {
+  request: Request;
+  params: { path?: string | string[] };
+  env: Env;
+}) => Response = ({ request, params }) => {
+  const url = new URL(request.url);
+  const raw = params.path;
+  const segments = (Array.isArray(raw) ? raw : raw ? [raw] : []).filter(Boolean);
+
+  // Still validate, so a checker is told the truth about a genuinely bad link.
+  if (!resolveTarget(segments, url)) return notFound();
+
+  return new Response(null, {
+    status: 204,
+    headers: {
+      "Cache-Control": "private, no-store",
+      "X-Robots-Tag": "noindex, nofollow",
+    },
+  });
+};

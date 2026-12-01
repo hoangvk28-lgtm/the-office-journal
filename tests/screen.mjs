@@ -78,5 +78,27 @@ if (call(humans[0], { botManagement: { score: 95 } }).status !== 302) { console.
 console.log(`cloudflare signals:       ${3 - cf}/3`);
 
 const total = fail + bf + ef + cf;
-console.log(total === 0 ? "\nALL PASS" : `\n${total} FAILURES`);
-process.exit(total ? 1 : 0);
+if (total) process.exitCode = 1;
+
+// HEAD must never redirect: it is what link checkers use, and a forwarded
+// HEAD would register an Amazon click for every link audited.
+{
+  const { onRequestHead } = await import("./go.mjs");
+  let hf = 0;
+  const good = onRequestHead({
+    request: new Request("https://www.theofficejournal.com/go/dp/B08HN37XC1", { method: "HEAD" }),
+    params: { path: ["dp", "B08HN37XC1"] },
+    env: {},
+  });
+  if (good.status !== 204 || good.headers.get("location")) { console.log("FAIL HEAD valid:", good.status, good.headers.get("location")); hf++; }
+  const bad = onRequestHead({
+    request: new Request("https://www.theofficejournal.com/go/dp/SHORT", { method: "HEAD" }),
+    params: { path: ["dp", "SHORT"] },
+    env: {},
+  });
+  if (bad.status !== 404) { console.log("FAIL HEAD invalid:", bad.status); hf++; }
+  console.log(`HEAD handling:            ${2 - hf}/2`);
+  if (hf) process.exitCode = 1;
+}
+
+console.log(process.exitCode ? "\nFAILURES" : "\nALL PASS");

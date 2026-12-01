@@ -230,7 +230,9 @@ target="_blank"
 ```
 
 - Build hrefs with `affiliateHref()`, `amazonSearchHref()` or `affiliateHrefForAsin()` from `lib/affiliate.ts`. `withAmazonTag()` is kept as a historical alias and now routes through `/go/` too.
-- `functions/go/[[path]].ts` (Cloudflare Pages Function) resolves these, attaches the tag **server-side**, and logs every click's user-agent and Cloudflare `verifiedBotCategory`. That click log is the project's evidence if Amazon ever queries the traffic - it is the only thing that distinguishes "crawlers did this" from an unsupported assertion. Do not remove the logging.
+- `functions/go/[[path]].ts` (Cloudflare Pages Function) resolves these, attaches the tag **server-side**, screens out automated traffic, and logs every request. Bots get a 403 and are **never** redirected, so Amazon never sees the request and never counts a click for it. Do not remove the screening or the logging: the screening is what prevents the bogus clicks, and the log is the project's evidence if Amazon ever queries the traffic.
+- **Screening must not depend on Cloudflare Bot Management.** `cf.botManagement.score` is an Enterprise feature and `cf.verifiedBotCategory` is only populated for bots Cloudflare has itself verified, so on this plan neither is reliably present. The Function uses them when available and falls back to a user-agent pattern list. Keep that list **conservative**: letting one crawler through costs a bogus click, but blocking one real browser costs a real sale. Never add a pattern that could appear in a genuine browser user-agent.
+- **The gateway has tests, and `tsc`/`next build` cover none of it** - a too-strict validator or a too-broad bot pattern fails silently in production. Run `tests/screen.mjs` and `tests/all.mjs` (see `tests/README.md`) before shipping any gateway change.
 - The redirect is **302, never 301**: a permanent redirect gets cached by browsers and CDNs, and a cached click never reaches the Function, which would put silent holes in the click log.
 - `robots.txt` disallows `/go/`, and every redirect carries `X-Robots-Tag: noindex, nofollow`.
 

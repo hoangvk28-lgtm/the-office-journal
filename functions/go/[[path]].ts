@@ -93,20 +93,51 @@ function resolveTarget(segments: string[], url: URL): string | null {
 }
 
 /**
- * Cloudflare classifies known crawlers itself, which is stronger evidence
- * than a user-agent string alone because it survives the "they could have
- * faked the UA" objection. `cf.verifiedBotCategory` is set for bots whose
- * identity Cloudflare has verified by reverse DNS.
+ * Bot patterns. A real browser's user-agent never contains any of these, so
+ * the list is deliberately conservative - a false positive here costs a real
+ * reader their purchase, which is far worse than letting one crawler through.
+ *
+ * Note on why we match user-agents at all: `cf.botManagement.score` is an
+ * Enterprise feature and `cf.verifiedBotCategory` is only populated for bots
+ * Cloudflare has itself verified, so on this plan neither is reliably
+ * present. We use them when they are there and fall back to this list when
+ * they are not, rather than depending on a signal we may not be getting.
  */
-function classify(request: Request): string {
+const BOT_UA_RE =
+  /bot|crawler|crawling|spider|scraper|slurp|headless|phantomjs|puppeteer|playwright|selenium|curl\/|wget|python-requests|python-urllib|aiohttp|httpx|scrapy|go-http-client|java\/|okhttp|libwww-perl|axios\/|node-fetch|got\/|archive\.org_bot|ia_archiver|facebookexternalhit|preview|fetch|monitor|uptime|validator|lighthouse/i;
+
+type Verdict = {
+  /** Why the request was allowed or blocked, recorded in the click log. */
+  reason: string;
+  blocked: boolean;
+};
+
+/**
+ * Decide whether a request is a real reader clicking through to Amazon.
+ *
+ * Blocked requests get a 403 and are NEVER redirected, so Amazon never sees
+ * the request and never counts a click for it. That is the whole point: the
+ * click log alone explained the spike after the fact, this stops it.
+ */
+function screen(request: Request): Verdict {
   const cf = (request as Request & { cf?: Record<string, unknown> }).cf;
+
   const verified = cf?.verifiedBotCategory;
-  if (typeof verified === "string" && verified.length > 0) return verified;
-  const score = cf?.botManagement as { score?: number } | undefined;
-  if (typeof score?.score === "number") {
-    return score.score <= 30 ? "likely-bot" : "likely-human";
+  if (typeof verified === "string" && verified.length > 0) {
+    return { reason: `verified-bot:${verified}`, blocked: true };
   }
-  return "unclassified";
+
+  const bm = cf?.botManagement as { score?: number } | undefined;
+  if (typeof bm?.score === "number" && bm.score <= 30) {
+    return { reason: `bot-score:${bm.score}`, blocked: true };
+  }
+
+  const ua = request.headers.get("user-agent") ?? "";
+  // A browser always sends a user-agent; an empty or stub one is automation.
+  if (ua.trim().length < 20) return { reason: "ua-missing", blocked: true };
+  if (BOT_UA_RE.test(ua)) return { reason: "ua-bot-pattern", blocked: true };
+
+  return { reason: typeof bm?.score === "number" ? `bot-score:${bm.score}` : "allowed", blocked: false };
 }
 
 export const onRequestGet: (context: {
@@ -123,34 +154,46 @@ export const onRequestGet: (context: {
 
   const userAgent = request.headers.get("user-agent") ?? "";
   const referer = request.headers.get("referer") ?? "";
-  const classification = classify(request);
+  const verdict = screen(request);
   const destination = segments.join("/");
+
+  // Every request is logged, allowed or blocked. The blocked rows are the
+  // evidence: they are a per-click record of how much of the traffic hitting
+  // these links is automated, which is what we would have to show Amazon.
+  const record = {
+    type: "affiliate_click",
+    destination,
+    outcome: verdict.blocked ? "blocked" : "redirected",
+    reason: verdict.reason,
+    userAgent: userAgent.slice(0, 256),
+    referer: referer.slice(0, 256),
+    country: request.headers.get("cf-ipcountry") ?? "",
+  };
 
   if (env.AFFILIATE_CLICKS) {
     env.AFFILIATE_CLICKS.writeDataPoint({
-      // indexes is limited to one value and is what the dataset is sampled
-      // by, so it holds the bot/human classification - the dimension that
-      // actually matters when reconstructing what a click spike was made of.
-      indexes: [classification],
-      blobs: [
-        destination,
-        userAgent.slice(0, 256),
-        referer.slice(0, 256),
-        request.headers.get("cf-ipcountry") ?? "",
-      ],
+      // indexes takes a single value and is what the dataset is sampled by,
+      // so it holds the outcome - the dimension that matters when
+      // reconstructing what a click spike was actually made of.
+      indexes: [record.outcome],
+      blobs: [record.destination, record.reason, record.userAgent, record.referer, record.country],
       doubles: [1],
     });
   } else {
-    console.log(
-      JSON.stringify({
-        type: "affiliate_click",
-        destination,
-        classification,
-        userAgent: userAgent.slice(0, 256),
-        referer: referer.slice(0, 256),
-        country: request.headers.get("cf-ipcountry") ?? "",
-      })
-    );
+    console.log(JSON.stringify(record));
+  }
+
+  if (verdict.blocked) {
+    // 403 and no Location header: the request stops here and never reaches
+    // Amazon, so no affiliate click is registered for it.
+    return new Response("Automated traffic is not forwarded to Amazon.", {
+      status: 403,
+      headers: {
+        "Cache-Control": "private, no-store",
+        "X-Robots-Tag": "noindex, nofollow",
+        "Content-Type": "text/plain; charset=utf-8",
+      },
+    });
   }
 
   return new Response(null, {
@@ -159,7 +202,7 @@ export const onRequestGet: (context: {
       Location: target,
       // 302 rather than 301: a permanent redirect would be cached by browsers
       // and intermediaries, and a cached click never reaches this Function,
-      // which would silently put a hole in the click log.
+      // which would silently put a hole in both the screening and the log.
       "Cache-Control": "private, no-store",
       "X-Robots-Tag": "noindex, nofollow",
       // Do not leak which guide page a reader came from to Amazon.
